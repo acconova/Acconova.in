@@ -1,74 +1,109 @@
-# Acconova – Free Online Utility & Accounting Tools
+# 🌐 Acconova – Free Online Utility & Accounting Tools
 
-Acconova is a growing collection of **free, fast, and SEO-optimized online tools** designed for students, accountants, developers, and businesses in India.
+Acconova is a free online tools platform designed to help **students, accountants, professionals, and businesses in India**.  
+The goal of Acconova is to provide **fast, accurate, and easy-to-use utility tools** without login, cost, or complexity.
 
-🌐 **Live Website:** https://acconova.in
+🔗 **Official Website:** https://acconova.in
 
 ---
 
-## 🚀 Available Tools
+## 🚀 Key Tools & Features
 
 ### 🔢 Number to Words Converter
-- Convert any number into words instantly
-- Supports large numbers (Indian numbering system)
-- Useful for cheques, accounting & documentation
+- Instantly convert numbers into words
+- Supports **Indian numbering system** (Lakh, Crore)
+- Useful for cheques, accounting, invoices, and documents
 
 ➡️ https://acconova.in/number-to-words
 
 ---
 
 ### 🏦 IFSC Code Finder
-- Search IFSC codes by bank, branch, or code
-- Covers all Indian banks (public & private)
-- Fast database-based lookup (no slow APIs)
+- Search IFSC codes by **bank, branch, or IFSC**
+- Covers all Indian public & private banks
+- Fast database-based lookup (no slow third-party APIs)
 
 ➡️ https://acconova.in/ifsc-code-finder
 
 ---
 
-### 📊 Accounting Utilities
-- Narration generators
-- Excel to Tally XML tools
-- GST & accounting helpers (work in progress)
+### 📊 Accounting & Utility Tools
+- Accounting narration generators
+- Excel to Tally XML helpers
+- Productivity tools for finance professionals  
+*(More tools are added regularly)*
+
+---
+
+## 🎯 Purpose of This Repository
+
+This repository represents the **codebase and structure** behind the Acconova tools platform.
+
+It is created to:
+- Share project structure and ideas
+- Maintain transparency
+- Build trust with users and developers
+- Support future open-source contributions
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Backend:** PHP (Secure & optimized)
+- **Backend:** PHP
 - **Database:** MySQL
 - **Frontend:** HTML, CSS, JavaScript, Bootstrap
-- **SEO:** Dynamic pages, schema markup, clean URLs
-- **Hosting:** Optimized for shared & cloud hosting
+- **SEO:** Clean URLs, dynamic pages, schema markup
+- **Performance:** Optimized queries & lightweight pages
 
 ---
 
-## 🎯 Project Goals
+## ⚡ Performance & SEO Focus
 
-- Provide **100% free tools** with no login required
-- Build lightweight, fast-loading pages
-- Follow **Google SEO & AdSense best practices**
-- Help accountants, students & professionals save time
-
----
-
-## 📈 Performance & SEO Focus
-
-- Low server response time
-- Optimized database queries
-- Auto-generated SEO-friendly pages
+- Fast server response time
+- SEO-friendly dynamic URLs
 - Clean internal linking structure
+- Optimized for Google Search & AdSense policies
+
+---
+
+## 🧑‍💼 Who Is This For?
+
+- Students & job seekers
+- Accountants & finance professionals
+- Small businesses
+- Developers looking for utility tools
+- Anyone who needs quick & free online tools
+
+---
+
+## 📌 How to Use
+
+1. Visit the official website  
+   👉 https://acconova.in
+2. Choose the required tool
+3. Use instantly — **no registration required**
 
 ---
 
 ## 🤝 Contributions & Feedback
 
-Suggestions, ideas, and improvements are always welcome.
+Suggestions, feedback, and improvements are always welcome.
 
-📩 Contact via website: https://acconova.in  
-⭐ If you find this useful, consider starring the repository!
+If you find Acconova useful:
+- ⭐ Star this repository
+- 🔗 Share the tools with others
 
 ---
 
-### 🔗 Official Website
-👉 https://acconova.in
+## 🔗 Important Links
+
+- 🌐 Website: https://acconova.in  
+- 🔢 Number to Words Tool: https://acconova.in/number-to-words  
+- 🏦 IFSC Code Finder: https://acconova.in/ifsc-code-finder  
+
+---
+
+## 🌱 Vision
+
+Acconova aims to become a **trusted free tools platform for India**,  
+focused on **simplicity, speed, and real-world usefulness**.
