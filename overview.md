@@ -45,11 +45,21 @@ Explore detailed product pages, calculators, and pricing on `acconova.in`:
 - **About AccoNova Technologies:** [https://acconova.in/about-us/](https://acconova.in/about-us/)
 - **Contact & Support (2-Hour Human Follow-Up SLA):** [https://acconova.in/contact/](https://acconova.in/contact/)
 
-### Free Payroll Calculators
+### Free Payroll Calculators & Statutory Guides
 - [CTC to In-Hand Salary Calculator](https://acconova.in/ctc-calculator/)
 - [EPF & EPS Calculator](https://acconova.in/epf-calculator/)
 - [State-Wise Professional Tax Calculator](https://acconova.in/pt-calculator/)
+- [Salary TDS Calculator](https://acconova.in/tds-calculator/)
+- [HRA Exemption Calculator](https://acconova.in/hra-calculator/)
+- [Gratuity Calculator](https://acconova.in/gratuity-calculator/)
+- [Statutory Bonus Calculator](https://acconova.in/bonus-calculator/)
+- [Leave Encashment Calculator](https://acconova.in/leave-encashment-calculator/)
+- [Notice Period Pay Calculator](https://acconova.in/notice-period-calculator/)
 - [Free Payslip Generator](https://acconova.in/payslip-generator/)
+- [Indian Payroll & Compliance Guides Hub](https://acconova.in/blog/)
+- [Product Architecture](https://acconova.in/product/) | [User Guide](https://acconova.in/user-guide/)
+- [Retail HR Software](https://acconova.in/hr-software-for-retail/) | [Manufacturing HRMS](https://acconova.in/hrms-software-for-manufacturing/)
+- [HRMS Platform Comparison](https://acconova.in/compare-hrms-keka-zoho-alternative/) | [AccoNova vs Keka](https://acconova.in/acconova-vs-keka/) | [AccoNova vs greytHR](https://acconova.in/acconova-vs-greythr/)
 
 ---
 
