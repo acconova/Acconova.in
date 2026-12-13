@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AccoNova Official Support & Sales
+    url: https://acconova.in/contact/
+    about: For account help, billing, onboarding, or private issues (2-hour human follow-up SLA).
+  - name: AccoNova HRMS User Guide
+    url: https://acconova.in/user-guide/
+    about: Step-by-step setup and module documentation.
+  - name: Explore All 37 HRMS Features
+    url: https://acconova.in/features/
+    about: Check whether a module is already available across Neev, Saral, Pragati, or Shikhar HR.

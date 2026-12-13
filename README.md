@@ -1,84 +1,185 @@
-# AccoNova HRMS - 100% Online Cloud HR & Payroll Management System
+# AccoNova HRMS: Cloud HR & Indian Statutory Payroll Software
 
-Welcome to the official repository framework for **AccoNova HRMS**, an advanced, entirely web-based HR and Payroll management solution tailored specifically for businesses, HR professionals, and accountants across India. 
+**Run attendance, leave approvals, employee records, and Indian statutory payroll from one cloud workspace.**
 
-AccoNova HRMS eliminates the inefficiencies of manual payroll tracking and rigid, offline desktop software. It provides a highly optimized, scalable, and completely online cloud platform to manage employee lifecycles, track real-time attendance, automate intricate salary calculations, and strictly maintain Indian statutory compliance.
+**[AccoNova HRMS](https://acconova.in/)** is built by **AccoNova Technologies** for Indian startups, MSMEs, factories, retail chains, and multi-branch companies. Instead of juggling fingerprint hardware, messy attendance spreadsheets, and late-night statutory calculations, teams manage their entire workforce lifecycle from any desktop browser or mobile Progressive Web App (PWA).
 
-## 🌐 Quick Access & Live Portals
-- **Official ERP Portal:** [https://erp.acconova.in](https://erp.acconova.in)
-- **Main Tools Platform:** [https://acconova.in](https://acconova.in)
+Start free for up to **15 employees** across **2 companies** on the **Neev HR** plan with zero setup fees.
 
----
-
-## 🚀 Key Modules & Functional Overview
-
-### 1. Automated Payroll Processing
-Managing payroll manually or through traditional spreadsheets leaves room for catastrophic errors and compliance risks. AccoNova HRMS automates the entire end-to-end processing pipeline:
-- **Dynamic Salary Calculation:** Automatically aggregates basic pay, allowances (HRA, DA, TA), and custom deductions based on real-time biometric and online attendance logs.
-- **Payslip Generation:** Instantly generates professional, breakdown-detailed PDF payslips for employees, accessible anytime via their secure web portals.
-- **Overtime & Bonus Rules:** Configurable algorithms to compute variable pay, festival bonuses, and daily overtime rates accurately.
-
-### 2. Comprehensive Indian Statutory Compliance
-Staying compliant with frequently changing government regulations is vital for modern enterprises. AccoNova HRMS natively computes, tracks, and formats data for:
-- **Employee Provident Fund (EPF):** Automated tracking and matching calculations for both employee and employer contributions under the latest EPFO rules.
-- **Employees' State Insurance (ESIC):** Seamless monthly wage checking and contribution processing for eligible workers.
-- **Tax Deducted at Source (TDS):** Automatic income tax projection, investment declaration tracking (under old and new regimes), and structured TDS calculation.
-- **Goods & Services Tax (GST) Integration:** Prepared ledger exports matching payroll inputs for flawless accounting and GSTIN alignment.
-
-### 3. Time & Attendance Management
-- **Web-Based Attendance Logging:** A clean, secure online portal for remote, hybrid, and in-office check-ins, fully optimized to eliminate buddy punching.
-- **Leave Management System:** Multi-tier digital approval workflows allowing employees to apply for casual, sick, or earned leaves, with instant real-time manager notifications.
-- **Shift Scheduling:** Flexible roster creation and roster allocation for complex multi-shift business workflows.
-
-### 4. 100% Online Cloud Multi-Tenant Architecture
-- **Strictly Web-Based:** No cumbersome local desktop software, local database installations, or server management required. Run the entire enterprise payroll operations seamlessly from any standard web browser.
-- **Secure Isolation:** Highly secure multi-tenant architecture ensuring complete data privacy, encryption, and secure isolation for every registered enterprise.
+- **Official Website:** [https://acconova.in/](https://acconova.in/)
+- **HRMS Web & PWA Portal:** [https://hrms.acconova.in/](https://hrms.acconova.in/)
+- **Create Your Free Workspace:** [https://hrms.acconova.in/register](https://hrms.acconova.in/register)
+- **Explore All 37 Modules:** [https://acconova.in/features/](https://acconova.in/features/)
+- **Compare Plans & Pricing:** [https://acconova.in/pricing/](https://acconova.in/pricing/)
 
 ---
 
-## 🛠️ Advanced Tech Stack & Infrastructure
+## Why Indian Businesses Switch to AccoNova
 
-The platform leverages cutting-edge web technologies to achieve blazing-fast speed, robust security, and reliable database indexing:
-- **Backend Engine:** Built using a secure, custom-tuned Modern PHP Architecture for highly optimized MVC processing, fast execution times, and strong object-oriented security filters.
-- **Database Tier:** Highly indexed, clean relational database structured for complex financial transactions and multi-tenant data isolation.
-- **Frontend Layer:** Designed using a high-performance modern UI stack (including dynamic JavaScript libraries and utility-first CSS) for highly interactive dashboards and a fully responsive, mobile-first layout.
-- **Cloud Infrastructure:** Finely tuned server configurations to deliver minimal server response times, equipped with automated security firewalls, strict data encryption, and high-availability endpoints.
+Growing teams in India hit the same roadblocks once headcount passes 10 to 15 people: proxy clock-ins, unread WhatsApp leave approvals, scattered PAN/Aadhaar records, and month-end EPFO, ESIC, and Professional Tax headaches. AccoNova brings every piece together:
 
----
-
-## 🎯 Target Audience
-
-AccoNova HRMS is custom-tailored to provide immense value to:
-- **HR Professionals & Managers:** Seeking an end-to-end automated platform to shift completely away from manual paperwork and attendance registers.
-- **Accountants & Senior Finance Executives:** Who require precise, formula-accurate compliance computations (EPF, ESIC, TDS) without dealing with manual spreadsheet errors.
-- **Small to Medium Enterprises (SMEs) in India:** Progressive businesses seeking premium, highly reliable cloud-based ERP infrastructure without astronomical subscription costs.
+1. **Built Around Indian Payroll & Tax Rules:** Calculate Basic, HRA, DA, allowances, overtime, loans, Loss of Pay (LOP), PF, ESIC, multi-state Professional Tax, Old vs. New Tax Regime TDS (Section 115BAC), and Form 16 Part A & B PDFs in one flow.
+2. **Zero Biometric Hardware Lock-In:** Capture attendance using mobile GPS geofencing with live selfies, or turn any standard Android tablet, iPad, or laptop into a shared face-recognition kiosk.
+3. **Web & Mobile PWA Access Everywhere:** Managers and employees check in, apply for leave, upload tax proofs, and download payslips straight from their browser with no extra app store bloat.
+4. **Structured Multi-Branch Governance:** Operate multiple work sites, branches, and group companies from a single workspace with clear role permissions and approval hierarchies.
 
 ---
 
-## ⚡ Performance & Search Engine Optimization (SEO) Focus
+## How AccoNova Works in 5 Simple Steps
 
-This public repository serves as a structural layout blueprint for our open-source tracking and developer alignment. The platform is intentionally engineered with:
-- Clean, SEO-friendly canonical and dynamic internal linking URLs.
-- High-speed static-rendered asset pipelines for pristine Core Web Vitals score on Google Search Console.
-- Schema markup integration optimized for modern financial and tool-based web search queries.
-
----
-
-## 🤝 Founder's Club Pre-Registration Offer
-
-We are currently running an exclusive, limited-time **Founder's Club** initiative to support growing Indian startups and businesses:
-- **The Offer:** The first **500 early adopters** who pre-register their organization on our secure cloud portal will receive **12 Months of Full Premium Access completely free** with no strings attached.
-- **How to Join:** Simply visit [https://erp.acconova.in](https://erp.acconova.in) and register your company profile to claim your extended online trial today.
+1. **Set Up Your Company in Minutes:** Create an account and configure departments, holiday calendars, leave policies, and Indian state tax settings with our guided setup wizard.
+2. **Onboard Your Team Digitally:** Invite staff through a self-registration link or import existing teams from Excel/CSV. Employees enter their PAN, Aadhaar, and bank details directly for HR review.
+3. **Track Daily Attendance Without Hardware:** Employees clock in via mobile GPS geofence, outdoor duty check-ins, or a shared front-desk face kiosk. Managers review missed punches and exceptions from one inbox.
+4. **Approve Leaves, Expenses & Shifts on the Go:** Staff submit leave requests, on-duty slips, and expense receipts from mobile or desktop; reporting managers review and approve in one tap.
+5. **Run Monthly Payroll & Export Statutory Files:** Sync verified attendance, overtime, LOP, and loan EMIs straight into monthly salary registers, batch PDF payslips, EPFO ECR uploads, ESIC summaries, and Form 16 certificates.
 
 ---
 
-## 🔗 Essential Resource Links
+## Complete Feature Suite (37 Modules Across 6 Pillars)
 
-For quick access and reference, feel free to explore our direct utility hubs:
-- [AccoNova ERP Dashboard](https://erp.acconova.in) - Secure online enterprise HR & Payroll login.
-- [AccoNova Free Accounting Tools](https://acconova.in) - High-speed financial calculators and utilities.
-- [Number to Words Converter India](https://acconova.in/number-to-words) - Instant Indian numbering system text generator.
-- [IFSC Code Finder Online](https://acconova.in/ifsc-code-finder) - Database-backed fast Indian bank branch locator.
+Explore full module details at [AccoNova Features & Modules](https://acconova.in/features/).
+
+### 1. Core HR & Employee Lifecycle Management
+Manage clean, centralized employee profiles from onboarding to exit:
+- **Centralized Employee Directory:** Store contact details, designations, salary history, KYC proofs, and reporting managers in one searchable master ledger.
+- **Paperless Self-Registration Onboarding:** Send onboarding invite links before Day 1 so candidates submit KYC documents and bank account details directly for HR verification.
+- **Organization Hierarchy & Reporting Lines:** Build visual org charts that route leave, expense, and attendance approvals along exact reporting chains.
+- **Company Document Vault & Policy Center:** Share offer letters, appointment letters, salary revisions, and company handbooks with digital employee acknowledgment tracking.
+- **HR Letter Templates:** Generate appointment, confirmation, increment, warning, and relieving letters quickly from templates.
+- **Asset Tracking & Inventory:** Track laptops, phones, SIM cards, ID cards, and equipment issued to each staff member across joining and exit.
+- **Ex-Employee & Alumni Archive:** Give separated staff read-only access to download historical payslips, relieving letters, and Form 16 documents without interrupting HR.
+
+Learn more: [Employee Records & Onboarding Software](https://acconova.in/employee-management-software-india/)
+
+### 2. Smart Attendance, GPS Geo-Fencing & Shift Rostering
+Eliminate buddy punching and manual muster-roll reconciliation:
+- **Inbuilt Face-Recognition Tablet Kiosk:** Turn any budget Android tablet, iPad, or reception laptop into a fast, touchless shared check-in kiosk with voice feedback.
+- **Mobile GPS Geo-Fencing & Selfie Check-In:** Verify field and branch clock-ins inside configured office perimeter boundaries with camera selfie capture and mock-location detection.
+- **Multi-Worksite & Multi-Branch Geofences:** Define separate GPS zones and attendance rules for warehouses, retail stores, factories, and regional offices.
+- **Outdoor Duty (OD) & Client Visit Logging:** Allow sales reps and service technicians to punch client visits from mobile with GPS stamps and manager approval.
+- **Late Marks, Grace Windows & Overtime Rules:** Automate grace periods, half-day deductions for cumulative late arrivals, and verified overtime calculation linked to payroll.
+- **Dynamic Shift Rosters & Auto-Rotation:** Schedule day, night, and rotational factory shifts, manage week-off patterns, and prevent understaffed shifts.
+
+Learn more: [GPS Attendance & Shift Tracking Software](https://acconova.in/attendance-tracking/)
+
+### 3. Leave Management & Holiday Policies
+Keep attendance registers and leave balances balanced automatically:
+- **Custom Leave Policies:** Configure Casual Leave (CL), Sick Leave (SL), Earned Leave (EL) accruals, carry-forward caps, and encashment rules.
+- **Sandwich Rule & Half-Day Support:** Automatically handle holidays falling between leave days and sync approved unpaid days straight to Loss of Pay (LOP).
+- **Branch-Wise Holiday Calendars:** Assign regional and national holidays per state or branch location.
+- **Instant Approval Flows:** Employees check live balances and apply in seconds; managers approve or reject from web or mobile PWA.
+
+Learn more: [Leave Management Software India](https://acconova.in/leave-management-software/)
+
+### 4. Automated Indian Payroll & Statutory Compliance
+Process error-free monthly salaries and stay ready for statutory filings:
+- **1-Click Automated Payroll Engine:** Pull verified attendance, approved leaves, LOP days, overtime, reimbursements, bonuses, arrears, and loan EMIs into monthly salary sheets.
+- **EPFO Compliance & ECR Text Export:** Automatically compute employee PF (12%) and employer EPF/EPS splits (up to the ₹15,000 statutory wage ceiling) and export ready-to-upload EPFO ECR files.
+- **ESIC Calculations:** Handle 0.75% employee and 3.25% employer contributions within the ₹21,000 ESIC wage threshold.
+- **28-State & UT Professional Tax (PT) Slabs:** Apply state-specific monthly PT rules across Maharashtra, Karnataka, Gujarat, West Bengal, Telangana, Tamil Nadu, Bihar, and more.
+- **Income Tax (TDS) & Regime Comparison:** Support Old Tax Regime exemptions (80C, 80D, HRA) alongside New Tax Regime slabs (Section 115BAC) with automatic monthly TDS adjustments.
+- **Batch Payslips & Form 16 PDFs:** Generate password-protected monthly payslips in bulk plus annual Form 16 Part A & B PDFs.
+- **Full & Final (F&F) Settlement & Gratuity:** Run structured multi-department clearance (HR, IT, Finance, Admin) covering leave encashment, notice-period recovery, and Gratuity Act 1972 rules.
+- **Employee Loans & Salary Advances:** Disburse advances, schedule monthly EMI deductions, and stop recoveries automatically once repaid.
+
+Learn more: [Payroll Management Software India](https://acconova.in/payroll-management/)
+
+### 5. Employee Self-Service (ESS), Manager Desk & HR Analytics
+Give employees, managers, and leadership the exact tools they need:
+- **Employee Self-Service (ESS) Portal:** Staff download payslips and Form 16, submit 80C/HRA tax declarations, upload investment proofs, view leave balances, and track company announcements.
+- **Expense Reimbursements:** Employees upload travel and bill receipts from mobile; approved claims flow cleanly into monthly payouts.
+- **Internal HR & IT Helpdesk Tickets:** Replace scattered chat requests with categorized support tickets, clear ownership, and status tracking.
+- **Manager Approvals Hub:** Review leaves, outdoor duties, regularizations, and expense claims from one consolidated action queue.
+- **Hiring & Applicant Tracking (ATS):** Track job requisitions, candidate screening stages, interview notes, and digital offer rollouts in one hiring board.
+- **Performance Reviews, OKRs & Training (LMS):** Align teams with measurable KRAs/OKRs, structured self and manager reviews, and internal learning materials.
+- **Multi-Entity ERP & Executive Analytics:** Monitor headcount, department payroll costs, absenteeism, and attrition across multiple group companies with role-based permissions and activity audit trails.
+
+Learn more: [Employee Self-Service Portal](https://acconova.in/self-service-portal/) | [Multi-Entity HRMS ERP](https://acconova.in/hrms-erp/) | [HR Software India](https://acconova.in/hr-software-india/)
+
+### 6. Nova AI HR & Compliance Assistant
+Work faster with built-in AI assistance inside your HR workspace:
+- **24/7 Policy & Labour Law Q&A:** Answer employee questions on leave balances, EPF, ESIC, Gratuity, and internal company policies in English and Hindi.
+- **Smart Document Reading & Pre-Payroll Review:** Speed up KYC/tax proof checks and spot unusual salary spikes or missing inputs before final payroll approval.
 
 ---
-*Developed with ❤️ for Indian Businesses, Accountants, and Finance Professionals.*
+
+## Free Indian HR & Payroll Calculators
+
+AccoNova also provides free, interactive online tools for Indian employers, HR teams, and employees:
+- **CTC to In-Hand Salary Calculator:** Estimate monthly take-home pay under Old and New Tax Regimes ([CTC Calculator](https://acconova.in/ctc-calculator/))
+- **EPF & EPS Calculator:** Calculate monthly employee/employer PF splits and retirement corpus ([EPF Calculator](https://acconova.in/epf-calculator/))
+- **State Professional Tax Calculator:** Check monthly PT deductions by state ([PT Calculator](https://acconova.in/pt-calculator/))
+- **HRA, Gratuity, Bonus, TDS, Leave Encashment & Notice Period Calculators** plus a **Free Payslip Generator** ([Payslip Generator](https://acconova.in/payslip-generator/))
+
+---
+
+## Transparent Pricing Plans (INR)
+
+Start free and scale only as your team grows. Compare full plan limits and interactive team calculators at [https://acconova.in/pricing/](https://acconova.in/pricing/).
+
+| Plan | Monthly | Yearly | Active Staff Limit | Buffer Limit | Included Capabilities |
+|---|---:|---:|---:|---:|---|
+| **Neev HR** | ₹0 | ₹0 | Up to 15 employees (2 companies) | - | Free Starter Plan: Core HR directory, inbuilt face attendance, leave & holiday management, payroll & salary sheets, bulk payslips, expense claims, announcements, OD |
+| **Saral HR** | ₹1,950 | ₹19,500 | Up to 50 employees | Up to 75 (+₹49/emp/mo) | Everything in Neev HR + GPS geofencing map, multi-location work zones, late/overtime rules, asset tracking, document vault & HR letters |
+| **Pragati HR** | ₹5,900 | ₹59,000 | Up to 100 employees | Up to 150 (+₹89/emp/mo) | Everything in Saral HR + PF/ESIC/PT statutory compliance, manager approvals portal, shift rosters, F&F settlement, tax declarations, policy center, helpdesk, ATS hiring, LMS training, OKRs/appraisals & HR analytics |
+| **Shikhar HR** | ₹15,800 | ₹158,000 | Up to 200 employees | Up to 300 (+₹139/emp/mo) | Everything in Pragati HR + multi-entity group company controls, custom role permission matrix, activity audit trails, ex-employee archive, employee loans & Form 16 PDF generation |
+
+---
+
+## Who AccoNova Is Built For
+
+- **Startups & Small Businesses (5 to 50 Staff):** Replace spreadsheets on Day 1 with the free Neev HR plan up to 15 employees, then grow cleanly into Saral HR.
+- **Manufacturing Plants, Warehouses & Factories:** Run multi-shift rotational rosters, shared tablet face kiosks at entry gates, overtime tracking, and ESIC/EPF compliance.
+- **Retail Chains, Clinics & Multi-Branch Offices:** Enforce branch-specific GPS geofences, holiday calendars, and centralized approvals across cities.
+- **Field Sales & On-Site Service Teams:** Capture verified outdoor duty check-ins, selfie attendance, and mobile expense reimbursements without hardware dependencies.
+
+---
+
+## Frequently Asked Questions
+
+**1. Is AccoNova free for small teams?**
+Yes. The **Neev HR Starter Plan** is ₹0/month for up to **15 employees** across **2 companies**, covering Core HR, inbuilt face attendance, leaves, salary sheets, and bulk payslips.
+
+**2. Do we need to buy biometric fingerprint machines?**
+No. AccoNova supports mobile GPS geofencing with selfie check-ins as well as shared face-recognition kiosks on standard tablets, iPads, or laptops.
+
+**3. Does AccoNova support Indian statutory compliance like EPF, ESIC, PT, TDS, and Form 16?**
+Yes. Paid tiers support automated EPF and ESIC calculations, EPFO ECR file exports, state-wise Professional Tax slabs across India, Old vs. New Regime TDS declarations, and Form 16 Part A & B PDFs.
+
+**4. Do employees need to install an app from Play Store or App Store?**
+No. AccoNova works cleanly on desktop browsers and as an installable Progressive Web App (PWA) on any Android or iOS smartphone.
+
+**5. Can we manage multiple branches or group companies under one account?**
+Yes. Growing plans support multi-location geofences and multiple branches, while **Shikhar HR** supports multi-entity group company controls, role permission matrices, and audit trails.
+
+---
+
+## About AccoNova Technologies & Support
+
+- **Company Name:** AccoNova Technologies ([About AccoNova](https://acconova.in/about-us/))
+- **Founder & CEO:** Ajay Kumar Thakur
+- **Registered Office:** Ward No. 09, Vill. Yadupatti, Charaut, Sitamarhi, Bihar - 843319, India
+- **Operations Base:** Noida, Uttar Pradesh (Delhi NCR), India
+- **Email:** `hello@acconova.in` | **Phone:** `+91 91283 64254`
+- **Contact & Support:** [https://acconova.in/contact/](https://acconova.in/contact/)
+- **Support Response:** Every support ticket receives an instant automated confirmation followed by human team follow-up within 2 hours (Monday to Saturday, 9:00 AM to 6:00 PM IST).
+
+### Official Channels & Profiles
+- [AccoNova Website](https://acconova.in/)
+- [AccoNova HRMS Portal](https://hrms.acconova.in/)
+- [LinkedIn](https://www.linkedin.com/in/acconova-in-3b6249405/)
+- [YouTube](https://www.youtube.com/@acconovaofficial)
+- [Instagram](https://www.instagram.com/acconova.in/)
+- [G2 Reviews](https://www.g2.com/products/acconova-hrms/reviews)
+- [SaaSHub](https://www.saashub.com/acconova)
+- [SaaSworthy](https://www.saasworthy.com/product/acconova-hrms--payroll)
+- [DEV Community](https://dev.to/acconova)
+
+### Additional Documentation in This Repository
+- [Platform Overview & Sitemap Index](./overview.md)
+- [Indian Statutory Payroll Compliance Guide](./INDIAN-PAYROLL-COMPLIANCE.md)
+- [Frequently Asked Questions (FAQ)](./FAQ.md)
+- [Customer Support & Help Channels](./SUPPORT.md)
+- [Security & Responsible Disclosure Policy](./SECURITY.md)
+- [Contributing Guidelines](./CONTRIBUTING.md)
+- [Code of Conduct](./CODE_OF_CONDUCT.md)
