@@ -8,7 +8,7 @@
 
 - **Contribution Split:** Computes the standard **12% employee EPF contribution** and employer split across **EPF (3.67%)** and **EPS (8.33%)**, respecting the **₹15,000 statutory wage ceiling** as well as employer EDLI and administrative charge configurations.
 - **EPFO ECR Readiness:** Compiles monthly wage, UAN, NCP days, and contribution breakdowns into ready-to-upload **EPFO Electronic Challan-cum-Return (ECR)** text files to avoid manual spreadsheet formatting mistakes.
-- **Try Free Tool:** [EPF & EPS Contribution Calculator](https://acconova.in/epf-calculator/)
+- **Try Free Tool:** [EPF & EPS Contribution Calculator](https://acconova.in/epf-calculator/) | [EPFO ECR `#~#` Automation Guide](https://acconova.in/blog/how-to-automate-epf-ecr-generation-and-payroll-compliance-in-india/)
 
 ---
 
