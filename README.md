@@ -103,13 +103,24 @@ Work faster with built-in AI assistance inside your HR workspace:
 
 ---
 
-## Free Indian HR & Payroll Calculators
+## Free Indian HR & Payroll Calculators (10 Live Tools)
 
-AccoNova also provides free, interactive online tools for Indian employers, HR teams, and employees:
-- **CTC to In-Hand Salary Calculator:** Estimate monthly take-home pay under Old and New Tax Regimes ([CTC Calculator](https://acconova.in/ctc-calculator/))
-- **EPF & EPS Calculator:** Calculate monthly employee/employer PF splits and retirement corpus ([EPF Calculator](https://acconova.in/epf-calculator/))
-- **State Professional Tax Calculator:** Check monthly PT deductions by state ([PT Calculator](https://acconova.in/pt-calculator/))
-- **HRA, Gratuity, Bonus, TDS, Leave Encashment & Notice Period Calculators** plus a **Free Payslip Generator** ([Payslip Generator](https://acconova.in/payslip-generator/))
+AccoNova provides free, interactive online tools for Indian employers, HR teams, and employees:
+- **CTC to In-Hand Salary Calculator (FY 2026-27):** Estimate monthly take-home pay under Old and New Tax Regimes ([CTC Calculator](https://acconova.in/ctc-calculator/))
+- **EPF & EPS Contribution Calculator:** Calculate monthly employee/employer PF splits and retirement corpus ([EPF Calculator](https://acconova.in/epf-calculator/))
+- **State Professional Tax Calculator:** Check monthly PT deductions across Indian states ([PT Calculator](https://acconova.in/pt-calculator/))
+- **Salary TDS & Income Tax Calculator:** Compute Section 115BAC vs Old Regime monthly TDS ([TDS Calculator](https://acconova.in/tds-calculator/))
+- **HRA Exemption Calculator:** Calculate Section 10(13A) metro/non-metro exemption ([HRA Calculator](https://acconova.in/hra-calculator/))
+- **Gratuity Calculator:** Calculate 15/26 formula gratuity under the Payment of Gratuity Act ([Gratuity Calculator](https://acconova.in/gratuity-calculator/))
+- **Statutory Bonus Calculator:** Estimate 8.33%–20% Payment of Bonus Act payouts ([Bonus Calculator](https://acconova.in/bonus-calculator/))
+- **Leave Encashment & Notice Period Calculators:** Compute exit settlement components ([Leave Encashment](https://acconova.in/leave-encashment-calculator/) | [Notice Period Pay](https://acconova.in/notice-period-calculator/))
+- **Free Salary Slip Generator:** Preview formatted Indian payslips ([Payslip Generator](https://acconova.in/payslip-generator/))
+
+## Indian Statutory Compliance Guides & Platform Comparisons
+
+- **Compliance Knowledge Hub:** [All HR & Payroll Guides](https://acconova.in/blog/) | [HRMS User Guide](https://acconova.in/user-guide/)
+- **EPF, ESIC, PT & TDS Guides:** [EPFO ECR `#~#` Automation](https://acconova.in/blog/how-to-automate-epf-ecr-generation-and-payroll-compliance-in-india/) | [ESIC Form 6 & Limits](https://acconova.in/blog/esi-scheme-compliance-guide-wage-limits-form6/) | [State PT Slabs FY 2026-27](https://acconova.in/blog/state-wise-professional-tax-slabs-due-dates-india/) | [Salary TDS & Section 115BAC](https://acconova.in/blog/how-to-calculate-tds-on-salary-india/) | [Full & Final Settlement Guide](https://acconova.in/blog/fnf-settlement-calculation-guide-indian-labour-laws/)
+- **Industry Solutions & Comparisons:** [HR Software for Retail](https://acconova.in/hr-software-for-retail/) | [HRMS for Manufacturing](https://acconova.in/hrms-software-for-manufacturing/) | [AccoNova vs Keka vs Zoho vs greytHR](https://acconova.in/compare-hrms-keka-zoho-alternative/) | [AccoNova vs Keka](https://acconova.in/acconova-vs-keka/) | [AccoNova vs greytHR](https://acconova.in/acconova-vs-greythr/)
 
 ---
 
@@ -170,10 +181,12 @@ Yes. Growing plans support multi-location geofences and multiple branches, while
 - [LinkedIn](https://www.linkedin.com/in/acconova-in-3b6249405/)
 - [YouTube](https://www.youtube.com/@acconovaofficial)
 - [Instagram](https://www.instagram.com/acconova.in/)
+- [Crozdesk Listing](https://crozdesk.com/software/acconova-hrms-payroll)
 - [G2 Reviews](https://www.g2.com/products/acconova-hrms/reviews)
 - [SaaSHub](https://www.saashub.com/acconova)
 - [SaaSworthy](https://www.saasworthy.com/product/acconova-hrms--payroll)
 - [DEV Community](https://dev.to/acconova)
+- [About.me Profile](https://about.me/acconova)
 
 ### Additional Documentation in This Repository
 - [Platform Overview & Sitemap Index](./overview.md)
