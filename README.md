@@ -14,6 +14,22 @@ Start free for up to **15 employees** across **2 companies** on the **Neev HR** 
 
 ---
 
+## Verified Product Screenshots (AccoNova HRMS)
+
+| HR Command Center | Automated Payroll Engine |
+|---|---|
+| ![AccoNova HR Command Center](assets/screenshots/01-AccoNova-HR-Command-Center.jpg) | ![AccoNova Payroll Engine](assets/screenshots/02-AccoNova-Payroll-Engine-Compliance.jpg) |
+
+| Form 16 & TDS Compliance | Shift Roster Matrix |
+|---|---|
+| ![AccoNova Form 16 & TDS](assets/screenshots/03-AccoNova-Form16-TDS-Management.jpg) | ![AccoNova Shift Roster Matrix](assets/screenshots/04-AccoNova-Shift-Roster-Matrix.jpg) |
+
+| Enterprise RBAC Permissions | Employee ESS & Payslips |
+|---|---|
+| ![AccoNova Role Permissions](assets/screenshots/05-AccoNova-Role-Based-Permissions.jpg) | ![AccoNova Employee Payslips](assets/screenshots/06-AccoNova-Employee-ESS-Payslips.jpg) |
+
+---
+
 ## Why Indian Businesses Switch to AccoNova
 
 Growing teams in India hit the same roadblocks once headcount passes 10 to 15 people: proxy clock-ins, unread WhatsApp leave approvals, scattered PAN/Aadhaar records, and month-end EPFO, ESIC, and Professional Tax headaches. AccoNova brings every piece together:
