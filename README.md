@@ -202,7 +202,13 @@ Yes. Growing plans support multi-location geofences and multiple branches, while
 - [SaaSHub](https://www.saashub.com/acconova)
 - [SaaSworthy](https://www.saasworthy.com/product/acconova-hrms--payroll)
 - [DEV Community](https://dev.to/acconova)
+- [PeerPush Listing](https://peerpush.com/p/acconova-hrms)
 - [About.me Profile](https://about.me/acconova)
+
+### Free Calculators, Statutory Guides & Comparisons
+- **Calculators:** [CTC to In-Hand](https://acconova.in/ctc-calculator/) | [EPF & EPS](https://acconova.in/epf-calculator/) | [State PT](https://acconova.in/pt-calculator/) | [Salary TDS](https://acconova.in/tds-calculator/) | [HRA](https://acconova.in/hra-calculator/) | [Gratuity](https://acconova.in/gratuity-calculator/) | [Bonus](https://acconova.in/bonus-calculator/) | [Leave Encashment](https://acconova.in/leave-encashment-calculator/) | [Notice Period](https://acconova.in/notice-period-calculator/) | [Payslip Generator](https://acconova.in/payslip-generator/)
+- **Guides:** [Knowledge Hub](https://acconova.in/blog/) | [EPF ECR `#~#`](https://acconova.in/blog/how-to-automate-epf-ecr-generation-and-payroll-compliance-in-india/) | [ESIC Form 6](https://acconova.in/blog/esi-scheme-compliance-guide-wage-limits-form6/) | [State PT Slabs](https://acconova.in/blog/state-wise-professional-tax-slabs-due-dates-india/) | [Salary TDS FY 26-27](https://acconova.in/blog/how-to-calculate-tds-on-salary-india/) | [F&F Settlement](https://acconova.in/blog/fnf-settlement-calculation-guide-indian-labour-laws/) | [GPS vs Biometrics](https://acconova.in/blog/geofenced-gps-attendance-vs-biometrics-msme/)
+- **Comparisons:** [Compare Hub](https://acconova.in/compare-hrms-keka-zoho-alternative/) | [vs Keka](https://acconova.in/acconova-vs-keka/) | [vs greytHR](https://acconova.in/acconova-vs-greythr/) | [vs Zoho People](https://acconova.in/acconova-vs-zoho-people/) | [vs factoHR](https://acconova.in/acconova-vs-factohr/) | [vs HROne](https://acconova.in/acconova-vs-hrone/) | [vs Pocket HRMS](https://acconova.in/acconova-vs-pocket-hrms/) | [Kredily Alternative](https://acconova.in/kredily-alternative/)
 
 ### Additional Documentation in This Repository
 - [Platform Overview & Sitemap Index](./overview.md)
